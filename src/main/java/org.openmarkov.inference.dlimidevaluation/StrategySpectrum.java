@@ -1,4 +1,4 @@
-package org.openmarkov.inference.geneticsearch;
+package org.openmarkov.inference.dlimidevaluation;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
