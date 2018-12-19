@@ -16,7 +16,10 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-/** This class acts as a manager to generate the possible startegies given a net and a horizon **/
+/**
+ * This class acts as a manager to generate the possible startegies given a net and a horizon
+ * @author IagoParis - 28/11/2018
+ **/
 public class StrategyManager {
 
     private List<List<Node>> orderedNodesBySlice;
@@ -119,7 +122,7 @@ public class StrategyManager {
                 for (Node reference : orderedNodesBySlice.get(0)) {
                     // Use of the blueprint here
                     String name = reference.getName().replaceFirst(" \\[\\d+]",
-                            " [" + Integer.toString(slice) + "]");
+                            " [" + slice + "]");
                     sliceNodes.add(probNet.getNode(name));
                 }
                 orderedNodesBySlice.add(sliceNodes);
