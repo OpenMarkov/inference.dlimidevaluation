@@ -56,7 +56,7 @@ public class StrategyManager {
 
         this.logger = LogManager.getLogger(StrategyManager.class.getName());
 
-
+        as
         this.horizon = horizon;
         orderedNodesBySlice = orderNodesBySlice(probNet);
 
