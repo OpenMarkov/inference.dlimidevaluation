@@ -11,12 +11,4 @@
 
     <artifactId>org.openmarkov.inference.dlimidevaluation</artifactId>
     <version>0.3.0-SNAPSHOT</version>
-
-    <dependencies>
-        <dependency>
-            <groupId>org.openmarkov</groupId>
-            <artifactId>org.openmarkov.core</artifactId>
-            <version>0.3.0-SNAPSHOT</version>
-        </dependency>
-    </dependencies>
 </project>
